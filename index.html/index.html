@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prime Cortex | AI Solutions</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Background Mesh -->
+    <div class="bg-mesh"></div>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">PrimeCortex</a>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#portfolio">Work</a></li>
+                <li><a href="#testimonials">Clients</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <a href="#contact" class="btn btn-primary nav-btn">Get Started</a>
+
+            <button class="mobile-menu-btn" id="menu-btn" aria-label="Toggle Navigation">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="neural-network-bg"></div>
+        <div class="container hero-content reveal">
+            <h1>PrimeCortex: <span>Next-Gen AI Automation</span></h1>
+            <p>We build intelligent systems that accelerate growth, optimize operations, and unlock new possibilities
+                for the future.</p>
+            <div class="hero-btns">
+                <a href="#demo" class="btn btn-primary">Book a Demo</a>
+                <a href="#services" class="btn btn-outline">Explore Services</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="container about-content reveal">
+            <div class="about-img glass-card">
+                <i class="fas fa-brain" style="font-size: 5rem; color: #fff; z-index: 1;"></i>
+            </div>
+            <div class="about-text">
+                <h2 class="section-title" style="text-align: left;">Who We Are</h2>
+                <h3>Pioneering the AI Frontier</h3>
+                <p>At Prime Cortex, we believe in the transformative power of Artificial Intelligence. Our team of elite
+                    data scientists, machine learning engineers, and product architects work synergistically to design
+                    solutions that matter.</p>
+                <p>We don't just build models; we build intelligent ecosystems tailored to solve complex challenges and
+                    elevate human potential.</p>
+                <a href="#contact" class="btn btn-outline" style="margin-top: 1rem;">Learn More</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section">
+        <div class="container">
+            <h2 class="section-title reveal">Our Services</h2>
+            <div class="services-grid">
+
+                <div class="glass-card service-card reveal">
+                    <i class="fas fa-headset service-icon" style="text-shadow: 0 0 15px var(--primary);"></i>
+                    <h4>AI Voice Agents</h4>
+                    <p>Realistic, 24/7 automated calling and natural conversations for businesses.</p>
+                </div>
+
+                <div class="glass-card service-card reveal">
+                    <i class="fas fa-comment-dots service-icon" style="text-shadow: 0 0 15px var(--secondary);"></i>
+                    <h4>Smart Chatbots</h4>
+                    <p>Intelligent LLM-based bots designed for efficient lead generation and round-the-clock support.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="section">
+        <div class="container">
+            <h2 class="section-title reveal">Featured Projects</h2>
+            <div class="portfolio-grid">
+
+                <div class="glass-card project-card reveal">
+                    <div class="project-img"></div>
+                    <div class="project-info">
+                        <h4>Aura - Smart Assistant</h4>
+                        <p>A context-aware enterprise AI assistant that reduced workflow redundancy by 40%.</p>
+                        <div class="project-tags">
+                            <span class="tag">NLP</span>
+                            <span class="tag">React</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="glass-card project-card reveal">
+                    <div class="project-img"></div>
+                    <div class="project-info">
+                        <h4>VisionTrack</h4>
+                        <p>Real-time manufacturing defect detection system using advanced edge AI computing.</p>
+                        <div class="project-tags">
+                            <span class="tag">Computer Vision</span>
+                            <span class="tag">Python</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="glass-card project-card reveal">
+                    <div class="project-img"></div>
+                    <div class="project-info">
+                        <h4>Predictive Analytics Engine</h4>
+                        <p>Financial forecasting tool leveraging deep learning for market trend analysis.</p>
+                        <div class="project-tags">
+                            <span class="tag">Machine Learning</span>
+                            <span class="tag">Data Sci</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="section">
+        <div class="container">
+            <h2 class="section-title reveal">Client Success</h2>
+            <div class="testimonials-grid">
+
+                <div class="glass-card testimonial-card reveal">
+                    <p>"Prime Cortex transformed our disjointed data into a unified, intelligent forecasting machine.
+                        Their expertise is unmatched."</p>
+                    <div class="client-info">
+                        <div class="client-avatar">E</div>
+                        <div class="client-details">
+                            <h4>Elena Rostova</h4>
+                            <span>CTO, FinTech Global</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="glass-card testimonial-card reveal">
+                    <p>"The NLP solutions provided completely revolutionized our customer support, cutting wait times by
+                        over 80%."</p>
+                    <div class="client-info">
+                        <div class="client-avatar">M</div>
+                        <div class="client-details">
+                            <h4>Marcus Chen</h4>
+                            <span>VP Product, Nexa</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <div class="container">
+            <h2 class="section-title reveal">Let's Connect</h2>
+            <div class="contact-container reveal">
+
+                <div class="contact-info">
+                    <h3>Ready to upgrade your business?</h3>
+                    <p>Reach out to discuss your AI needs, custom integrations, or just to say hello. Our team is ready
+                        to help you innovate.</p>
+
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>primecortex.ai@gmail.com</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <span>+1 (555) 123-4567</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-location-dot"></i>
+                            <span>100 Innovation Drive, Silicon Valley, CA</span>
+                        </div>
+                        <div style="margin-top: 1.5rem;">
+                            <a href="https://wa.me/919256647103" target="_blank" class="btn btn-primary"
+                                style="padding: 0.6rem 1.2rem; font-size: 0.9rem;">
+                                <i class="fab fa-whatsapp" style="margin-right: 0.5rem; color: #fff;"></i> Message on
+                                WhatsApp
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="glass-card">
+                    <form id="contact-form" class="contact-form"
+                        action="https://formspree.io/f/primecortex.ai@gmail.com" method="POST">
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <input type="text" id="name" name="name" placeholder="John Doe">
+                            <span class="error-msg" id="name-error">Please enter your name</span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" placeholder="john@example.com">
+                            <span class="error-msg" id="email-error">Please enter a valid email</span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="4"
+                                placeholder="How can we help you?"></textarea>
+                            <span class="error-msg" id="msg-error">Please enter a message</span>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
+                        <div id="success-msg"
+                            style="color: #10b981; display: none; text-align: center; margin-top: 1rem; font-size: 0.9rem;">
+                            Message sent successfully!</div>
+                    </form>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <a href="#" class="logo">PrimeCortex</a>
+                    <p>Pioneering the future of intelligent applications and machine learning solutions for modern
+                        enterprises.</p>
+                    <div class="social-links">
+                        <a href="https://www.instagram.com/primecortex.ai" target="_blank" aria-label="Instagram"><i
+                                class="fab fa-instagram"></i></a>
+                        <a href="https://wa.me/919256647103" target="_blank" aria-label="WhatsApp"><i
+                                class="fab fa-whatsapp"></i></a>
+                        <a href="#" aria-label="Telegram"><i class="fab fa-telegram-plane"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <div class="footer-links">
+                        <a href="#about">About</a>
+                        <a href="#services">Services</a>
+                        <a href="#portfolio">Careers</a>
+                        <a href="#contact">Contact</a>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Legal</h4>
+                    <div class="footer-links">
+                        <a href="#">Privacy Policy</a>
+                        <a href="#">Terms of Service</a>
+                        <a href="#">Cookie Policy</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                &copy; <span id="year"></span> Prime Cortex AI. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom Scripts -->
+    <script src="script.js"></script>
+</body>
+
+</html>
